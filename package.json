@@ -31,7 +31,7 @@
     "unified": "^11.0.3",
     "unist-util-filter": "^5.0.1",
     "unist-util-remove": "^4.0.0",
-    "zod": "^3.22.4"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@apify/tsconfig": "^0.2.0",
