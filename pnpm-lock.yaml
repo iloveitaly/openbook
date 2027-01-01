@@ -88,8 +88,8 @@ importers:
         specifier: ^6.0.2
         version: 6.0.2(prettier@3.10.1)(supports-color@7.2.0)
       '@types/eslint-config-prettier':
-        specifier: ^6.11.1
-        version: 6.11.3
+        specifier: ^10.1.8
+        version: 10.1.8(eslint@8.57.1(supports-color@7.2.0))
       '@types/node':
         specifier: ^26.6.6
         version: 26.6.6
@@ -106,14 +106,14 @@ importers:
         specifier: ^8.51.0
         version: 8.57.1(supports-color@7.2.0)
       eslint-config-prettier:
-        specifier: ^9.0.0
-        version: 9.1.2(eslint@8.57.1(supports-color@7.2.0))
+        specifier: ^10.2.0
+        version: 10.2.0(eslint@8.57.1(supports-color@7.2.0))
       eslint-gitignore:
         specifier: ^0.1.0
         version: 0.1.0(eslint@8.57.1(supports-color@7.2.0))(supports-color@7.2.0)
       eslint-plugin-prettier:
         specifier: ^5.5.7
-        version: 5.5.7(eslint-config-prettier@9.1.2(eslint@8.57.1(supports-color@7.2.0)))(eslint@8.57.1(supports-color@7.2.0))(prettier@3.10.1)
+        version: 5.5.7(eslint-config-prettier@10.2.0(eslint@8.57.1(supports-color@7.2.0)))(eslint@8.57.1(supports-color@7.2.0))(prettier@3.10.1)
       prettier:
         specifier: ^3.10.1
         version: 3.10.1
@@ -983,8 +983,9 @@ packages:
   '@types/debug@4.1.13':
     resolution: {integrity: sha512-KSVgmQmzMwPlmtljOomayoR89W4FynCAi3E8PPs7vmDVPe84hT+vGPKkJfThkmXs0x0jAaa9U8uW8bbfyS2fWw==}
 
-  '@types/eslint-config-prettier@6.11.3':
-    resolution: {integrity: sha512-3wXCiM8croUnhg9LdtZUJQwNcQYGWxxdOWDjPe1ykCqJFPVpzAKfs/2dgSoCtAvdPeaponcWPI7mPcGGp9dkKQ==}
+  '@types/eslint-config-prettier@10.1.8':
+    resolution: {integrity: sha512-6A3FBC0qx8eijTpXEoNdrGwWsle9f/N1k58GaH1FblB5EbQxRKdzDsoBDkqbx9MEUNqjUUUjHGpZVscpRR90zQ==}
+    deprecated: This is a stub types definition. eslint-config-prettier provides its own type definitions, so you do not need this installed.
 
   '@types/estree@1.0.9':
     resolution: {integrity: sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==}
@@ -1728,8 +1729,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-prettier@9.1.2:
-    resolution: {integrity: sha512-iI1f+D2ViGn+uvv5HuHVUamg8ll4tN+JRHGc6IJi4TP9Kl976C57fzPXgseXNs8v0iA8aSJpHsTWjDb9QJamGQ==}
+  eslint-config-prettier@10.2.0:
+    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -4616,7 +4617,11 @@ snapshots:
     dependencies:
       '@types/ms': 2.1.0
 
-  '@types/eslint-config-prettier@6.11.3': {}
+  '@types/eslint-config-prettier@10.1.8(eslint@8.57.1(supports-color@7.2.0))':
+    dependencies:
+      eslint-config-prettier: 10.2.0(eslint@8.57.1(supports-color@7.2.0))
+    transitivePeerDependencies:
+      - eslint
 
   '@types/estree@1.0.9': {}
 
@@ -5524,7 +5529,7 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-prettier@9.1.2(eslint@8.57.1(supports-color@7.2.0)):
+  eslint-config-prettier@10.2.0(eslint@8.57.1(supports-color@7.2.0)):
     dependencies:
       eslint: 8.57.1(supports-color@7.2.0)
 
@@ -5537,14 +5542,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-prettier@5.5.7(eslint-config-prettier@9.1.2(eslint@8.57.1(supports-color@7.2.0)))(eslint@8.57.1(supports-color@7.2.0))(prettier@3.10.1):
+  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.2.0(eslint@8.57.1(supports-color@7.2.0)))(eslint@8.57.1(supports-color@7.2.0))(prettier@3.10.1):
     dependencies:
       eslint: 8.57.1(supports-color@7.2.0)
       prettier: 3.10.1
       prettier-linter-helpers: 1.0.1
       synckit: 0.12.3
     optionalDependencies:
-      eslint-config-prettier: 9.1.2(eslint@8.57.1(supports-color@7.2.0))
+      eslint-config-prettier: 10.2.0(eslint@8.57.1(supports-color@7.2.0))
 
   eslint-scope@7.2.2:
     dependencies:
